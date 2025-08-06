@@ -1,0 +1,6 @@
+Data: 43
+Parent Node Path: Node2.txt
+Left Child Path: Node6.txt
+Right Child Path: Node10.txt
+Height: 1
+Color: Black

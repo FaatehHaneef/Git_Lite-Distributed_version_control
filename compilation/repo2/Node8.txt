@@ -1,0 +1,6 @@
+Data: 20
+Parent Node Path: Node7.txt
+Left Child Path: None
+Right Child Path: None
+Height: 0
+Color: Red

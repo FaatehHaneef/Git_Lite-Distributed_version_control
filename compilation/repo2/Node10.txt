@@ -1,0 +1,6 @@
+Data: 57
+Parent Node Path: Node5.txt
+Left Child Path: None
+Right Child Path: None
+Height: 0
+Color: Red

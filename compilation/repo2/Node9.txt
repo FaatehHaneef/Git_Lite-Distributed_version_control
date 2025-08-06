@@ -1,0 +1,6 @@
+Data: 82
+Parent Node Path: Node3.txt
+Left Child Path: None
+Right Child Path: None
+Height: 0
+Color: Red
